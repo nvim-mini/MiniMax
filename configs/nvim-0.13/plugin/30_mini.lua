@@ -49,6 +49,7 @@ now(function() vim.cmd('colorscheme minischeme') end)
 -- - `\` + key - toggle common options. Like `\h` toggles highlighting search.
 -- - `<C-hjkl>` (four combos) - navigate between windows.
 -- - `<M-hjkl>` in Insert/Command mode - navigate in that mode.
+-- - `*` and `#` start the search without moving the cursor.
 --
 -- See also:
 -- - `:h MiniBasics.config.options` - list of adjusted options
@@ -63,6 +64,8 @@ now(function()
       windows = true,
       -- Create `<M-hjkl>` mappings for navigation in Insert and Command modes
       move_with_alt = true,
+      -- Make */# not move cursor and better integrated n/N
+      search = true,
     },
   })
 end)
@@ -616,15 +619,6 @@ later(function()
       map.gen_integration.diagnostic(),
     },
   })
-
-  -- Map built-in navigation characters to force map refresh
-  for _, key in ipairs({ 'n', 'N', '*', '#' }) do
-    local rhs = key
-      -- Also open enough folds when jumping to the next match
-      .. 'zv'
-      .. '<Cmd>lua MiniMap.refresh({}, { lines = false, scrollbar = false })<CR>'
-    vim.keymap.set('n', key, rhs)
-  end
 end)
 
 -- Move any selection in any direction. Example usage in Normal mode:
