@@ -2,6 +2,8 @@
 
 - Remove the note from `nvim-0.13` config about unstable status of Neovim 0.13.
 
+- Add a note in `nvim-0.12` config about Neovim 0.12 not being the latest stable release.
+
 ## 2026-11-28
 
 - Enable new `config.mappings.search` in 'mini.basics' for `*` / `#` that do not move cursor and for better integrated `n` / `N`.
