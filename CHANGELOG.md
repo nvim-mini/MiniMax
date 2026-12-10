@@ -1,5 +1,13 @@
 ## 2026-12-10
 
+- Improve Neovim>=0.13 specific configurations:
+
+    - Add `u` flag to `'shortmess'` option to not show undo and redo messages (like "Already at oldest change").
+
+    - Set `'updatetime'` to a reasonably low value (200), as built-in diagnostic uses it (through `:h CursorHold` event) to debounce showing current line messages.
+
+    - Enable tree-sitter parsing for `diff` language, as its parser is pre-installed on Neovim>=0.13.
+
 - React to the Neovim 0.13.0 stable release:
 
     - Add a note in `nvim-0.12` config about Neovim 0.12 not being the latest stable release.

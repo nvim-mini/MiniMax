@@ -53,8 +53,8 @@ now_if_args(function()
   local languages = {
     -- These are already pre-installed with Neovim. Used as an example.
     'lua',
-    'vimdoc',
     'markdown',
+    'vimdoc',
     -- Add here more languages with which you want to use tree-sitter
     -- To see available languages:
     -- - Execute `:=require('nvim-treesitter').get_available()`
