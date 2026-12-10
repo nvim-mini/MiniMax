@@ -1,8 +1,12 @@
 ## 2026-12-10
 
-- Remove the note from `nvim-0.13` config about unstable status of Neovim 0.13.
+- React to the Neovim 0.13.0 stable release:
 
-- Add a note in `nvim-0.12` config about Neovim 0.12 not being the latest stable release.
+    - Add a note in `nvim-0.12` config about Neovim 0.12 not being the latest stable release.
+
+    - Remove a note from `nvim-0.13` config about unstable status of Neovim 0.13.
+
+    - Add a new reference config `nvim-0.14` for Neovim>=0.14 (currently under development).
 
 ## 2026-11-28
 

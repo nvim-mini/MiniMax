@@ -21,6 +21,7 @@ body:
         - 0.11.x
         - 0.12.x
         - 0.13.x
+        - 0.14 (!at least latest Nightly build!)
       default: 4
     validations:
       required: true
