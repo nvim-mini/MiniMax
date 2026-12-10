@@ -7,7 +7,7 @@ Available:
 - [`nvim-0.10`](nvim-0.10) - for Neovim>=0.10
 - [`nvim-0.11`](nvim-0.11) - for Neovim>=0.11
 - [`nvim-0.12`](nvim-0.12) - for Neovim>=0.12
-- [`nvim-0.13`](nvim-0.13) - for Neovim>=0.13 (currently under development)
+- [`nvim-0.13`](nvim-0.13) - for Neovim>=0.13
 
 Differences between selected configs:
 

@@ -20,8 +20,8 @@ body:
         - 0.10.x
         - 0.11.x
         - 0.12.x
-        - 0.13 (!at least latest Nightly build!)
-      default: 3
+        - 0.13.x
+      default: 4
     validations:
       required: true
   - type: textarea
